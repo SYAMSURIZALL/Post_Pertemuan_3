@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="rbMale" type="id" />
+    <item name="rbFemale" type="id" />
+</resources>
